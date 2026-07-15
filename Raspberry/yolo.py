@@ -22,7 +22,7 @@ url = 'http://192.168.137.200/capture'
 INFLUX_TOKEN = "TOKEN_REMOVIDO"
 INFLUX_ORG = "FacultadIng" 
 INFLUX_URL = "http://localhost:8086"
-INFLUX_BUCKET = "Reto_SoC"
+INFLUX_BUCKET = "telemetria_tractor"
 
 influx_client = InfluxDBClient(url=INFLUX_URL, token=INFLUX_TOKEN, org=INFLUX_ORG)
 write_api = influx_client.write_api(write_options=SYNCHRONOUS)
