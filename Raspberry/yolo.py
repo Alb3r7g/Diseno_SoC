@@ -1,4 +1,5 @@
 # -*- coding: utf-8 -*-
+import os
 import cv2
 import urllib.request
 import numpy as np
@@ -19,7 +20,7 @@ lock_frame = threading.Lock()
 url = 'http://192.168.137.200/capture'
 
 # --- InfluxDB ---
-INFLUX_TOKEN = "TOKEN_REMOVIDO"
+INFLUX_TOKEN = os.environ.get("INFLUX_TOKEN", "")  # export INFLUX_TOKEN=... antes de correr
 INFLUX_ORG = "FacultadIng" 
 INFLUX_URL = "http://localhost:8086"
 INFLUX_BUCKET = "Reto_SoC"

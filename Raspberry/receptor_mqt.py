@@ -6,7 +6,7 @@ from influxdb_client import InfluxDBClient, Point, WritePrecision
 from influxdb_client.client.write_api import SYNCHRONOUS
 
 #Nuestras llaves y configuracion
-INFLUX_TOKEN = "TOKEN_REMOVIDO"
+INFLUX_TOKEN = os.environ.get("INFLUX_TOKEN", "")  # export INFLUX_TOKEN=... antes de correr
 INFLUX_ORG = "FacultadIng" 
 INFLUX_URL = "http://localhost:8086"
 INFLUX_BUCKET = "Reto_SoC"
